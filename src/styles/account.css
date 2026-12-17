@@ -1,0 +1,229 @@
+.account-page {
+  padding: 65px 8%;
+  min-height: 65vh;
+}
+
+.account-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.account-heading > p {
+  color: #a17c5d;
+  letter-spacing: 3px;
+  font-size: 11px;
+}
+
+.account-heading h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+  margin: 12px 0;
+}
+
+.account-heading span {
+  color: #8b6f55;
+}
+
+.account-content {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 35px;
+  max-width: 1050px;
+  margin: auto;
+}
+
+.account-sidebar,
+.account-details {
+  background: #fffdf9;
+  padding: 30px;
+}
+
+.account-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.account-sidebar h3 {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 10px;
+}
+
+.account-sidebar a {
+  color: #59483b;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.account-sidebar a:hover,
+.account-sidebar .account-active {
+  color: #b45b5b;
+}
+
+.account-details h2 {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 10px;
+}
+
+.account-description {
+  color: #8b6f55;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.profile-field {
+  padding: 18px 0;
+  border-bottom: 1px solid #eee5da;
+}
+
+.profile-field span {
+  color: #987e68;
+  font-size: 12px;
+}
+
+.profile-field p {
+  margin-top: 7px;
+  font-size: 15px;
+}
+
+.account-shortcuts {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.account-shortcuts a {
+  color: #8b6f55;
+  font-size: 14px;
+}
+
+@media (max-width: 700px) {
+  .account-content {
+    grid-template-columns: 1fr;
+  }
+
+  .account-page {
+    padding: 40px 5%;
+  }
+
+  .account-heading {
+    margin-bottom: 35px;
+  }
+
+  .account-heading h1 {
+    font-size: 30px;
+  }
+
+  .account-sidebar,
+  .account-details {
+    padding: 22px;
+  }
+}
+
+.profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.profile-form .profile-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.profile-form input {
+  padding: 12px;
+  border: 1px solid #d8c9b9;
+  background: #fffdf9;
+  color: #59483b;
+  outline: none;
+}
+
+.profile-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.profile-actions button,
+.edit-profile-button {
+  padding: 12px 22px;
+  background: #59483b;
+  color: white;
+  border: 1px solid #59483b;
+  cursor: pointer;
+}
+
+.profile-actions button[type="button"] {
+  background: transparent;
+  color: #59483b;
+}
+
+.profile-message {
+  color: #55764d;
+  margin-bottom: 15px;
+}
+
+.saved-addresses {
+  margin-top: 45px;
+  padding-top: 30px;
+  border-top: 1px solid #e5ddd2;
+}
+
+.saved-addresses h2 {
+  margin-bottom: 10px;
+  font-family: 'Playfair Display', serif;
+}
+
+.saved-addresses h3 {
+  margin: 25px 0 15px;
+  font-family: 'Playfair Display', serif;
+}
+
+.saved-address-card {
+  border: 1px solid #e5ddd2;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px 0;
+  background: #fffdf9;
+}
+
+.saved-address-card p {
+  margin-top: 7px;
+}
+
+.address-actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.address-actions button {
+  border: none;
+  background: transparent;
+  color: #8a6348;
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 14px;
+}
+.saved-address-selector {
+  margin: 20px 0;
+}
+
+.saved-address-selector label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.saved-address-selector select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d9cfc2;
+  border-radius: 5px;
+  background: #fffdf9;
+  color: #59483b;
+  font-family: inherit;
+}

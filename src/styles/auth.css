@@ -1,0 +1,131 @@
+.auth-page {
+  min-height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+}
+
+.auth-container {
+  width: 100%;
+  max-width: 450px;
+  background: #fffdf9;
+  padding: 40px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.06);
+}
+
+.auth-container h1 {
+  font-family: 'Playfair Display', serif;
+  text-align: center;
+  font-size: 32px;
+}
+
+.auth-container > p {
+  text-align: center;
+  color: #8b6f55;
+  margin: 12px 0 30px;
+}
+
+.auth-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.auth-container label {
+  font-size: 14px;
+}
+
+.auth-container input {
+  padding: 13px;
+  border: 1px solid #d6c9ba;
+  outline: none;
+  background: white;
+  margin-bottom: 10px;
+}
+
+.auth-container input:focus {
+  border-color: #59483b;
+}
+
+.auth-container form button {
+  padding: 14px;
+  background: #59483b;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.auth-switch {
+  font-size: 14px;
+  margin-top: 25px;
+}
+
+.auth-switch a {
+  color: #9b7051;
+  font-weight: 600;
+}
+
+@media (max-width: 480px) {
+  .auth-page {
+    padding: 35px 5%;
+  }
+
+  .auth-container {
+    padding: 28px 20px;
+  }
+
+  .auth-container h1 {
+    font-size: 28px;
+  }
+}
+.account-link {
+  text-decoration: none;
+  color: #59483b;
+  font-size: 13px;
+  font-weight: 600;
+  border: 1px solid #c9b9a6;
+  padding: 9px 14px;
+  transition: 0.3s ease;
+}
+
+.account-link:hover {
+  background: #59483b;
+  color: white;
+}
+
+.auth-error {
+  color: #b44343;
+  font-size: 13px;
+  margin: 5px 0;
+}
+
+.logout-button {
+  padding: 12px 24px;
+  margin-top: 25px;
+  background: transparent;
+  color: #a34d4d;
+  border: 1px solid #a34d4d;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.logout-button:hover {
+  background: #a34d4d;
+  color: white;
+}
+.nav-logout {
+  background: transparent;
+  border: none;
+  color: #59483b;
+  font-family: inherit;
+  font-size: inherit;
+  cursor: pointer;
+  padding: 8px 10px;
+  transition: 0.3s ease;
+}
+
+.nav-logout:hover {
+  color: #b45b5b;
+}
